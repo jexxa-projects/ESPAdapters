@@ -5,6 +5,11 @@
 
 # ESPAdapters
 
+
+> [!IMPORTANT]
+> **Due to its success and growing adoption, this project has graduated into [JexxaAdapters](https://github.com) (`adapter-esp` and `adapter-esp-test`). As a result, this repository is now archived.**
+
+
 **ESPAdapters** is an extension for [Jexxa](https://www.jexxa.io/) and [JLegMed](https://github.com/jexxa-projects/JLegMed) that adds Event Stream Processing (ESP) capabilities.\
 It provides templates and utilities for integrating event-driven architectures in JLegMed applications, leveraging common microservice and messaging patterns.
 
